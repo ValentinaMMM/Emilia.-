@@ -1,0 +1,193 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6e9e5">
+<title>Para Emy ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+:root{
+  --cream:#fffaf6;--paper:#fffdfb;--pink:#e7b9c1;--rose:#bd7885;
+  --deep:#875b52;--brown:#604239;--cocoa:#3f2b27;--gold:#c9a77c;
+  --pale:#f8e9e7;--line:#e9cfd0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;min-height:100vh;color:var(--cocoa);
+  font-family:'DM Sans',sans-serif;
+  background:
+    radial-gradient(circle at 15% 10%,#fff 0 1px,transparent 2px),
+    radial-gradient(circle at 80% 30%,#fff8fa 0 1.5px,transparent 2.5px),
+    linear-gradient(145deg,#f1d8d5,#fbefeb 48%,#e8d2c5);
+  background-size:31px 31px,43px 43px,auto;
+  overflow-x:hidden;
+}
+button{font:inherit}
+.wrap{width:min(100%,560px);margin:auto;padding:20px 15px 40px}
+.topline{display:flex;justify-content:center;align-items:center;gap:10px;color:#9e7770;font-size:10px;letter-spacing:.25em;text-transform:uppercase;margin:8px 0 15px}
+.topline:before,.topline:after{content:"";height:1px;width:32px;background:#cda4a0}
+.hero{
+  position:relative;text-align:center;padding:34px 22px 30px;
+  background:linear-gradient(160deg,rgba(255,253,250,.96),rgba(255,247,244,.93));
+  border:1px solid rgba(174,125,119,.6);
+  box-shadow:0 18px 45px rgba(91,58,49,.13);
+  border-radius:190px 190px 28px 28px;
+  overflow:hidden;
+}
+.hero:before{content:"";position:absolute;inset:10px;border:1px dashed #d6aeb0;border-radius:180px 180px 20px 20px;pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.mini{font-family:'Playfair Display',serif;color:var(--rose);font-style:italic;font-size:17px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(66px,18vw,91px);font-weight:500;line-height:1;margin:12px 0 5px;color:var(--brown);text-shadow:2px 3px 0 #f3d8d8}
+.tagline{font-family:'Playfair Display',serif;font-style:italic;color:#9b7068;font-size:18px;margin:10px 0 18px}
+.heart-seal{
+  width:84px;height:84px;margin:17px auto 4px;border-radius:50%;
+  display:grid;place-items:center;color:#fff;font-size:39px;
+  background:radial-gradient(circle at 30% 25%,#e9c2c8,#bd7885 72%);
+  border:1px solid #fff;outline:1px solid #c28b91;outline-offset:4px;
+  box-shadow:0 8px 18px #c9959944;animation:float 3s ease-in-out infinite;
+}
+@keyframes float{50%{transform:translateY(-5px)}}
+.sparkle{position:absolute;color:#d4ad8c;text-shadow:0 0 8px #edcfce;font-size:19px;animation:twinkle 2.5s ease-in-out infinite}
+.sp1{top:53px;left:35px}.sp2{top:115px;right:35px;animation-delay:.7s}.sp3{bottom:43px;left:44px;animation-delay:1.2s}.sp4{bottom:55px;right:40px;animation-delay:.4s}
+@keyframes twinkle{50%{opacity:.35;transform:scale(.8) rotate(20deg)}}
+.ribbon{display:flex;align-items:center;justify-content:center;gap:12px;margin:25px 0;color:var(--rose);font-size:17px}
+.ribbon:before,.ribbon:after{content:"";height:1px;width:75px;background:linear-gradient(90deg,transparent,#cda4a0)}
+.ribbon:after{transform:scaleX(-1)}
+.intro{padding:23px 19px;margin-top:17px;background:rgba(255,253,250,.86);border:1px solid var(--line);border-radius:18px;box-shadow:0 9px 24px #77534b12}
+.kicker{font-size:10px;letter-spacing:.23em;text-transform:uppercase;color:#b07c7e;text-align:center;margin:0 0 12px}
+h2{font:500 27px 'Playfair Display',serif;text-align:center;color:var(--deep);margin:0 0 15px}
+.intro p,.letter p{font:16px/1.8 'Playfair Display',serif;color:#654a41;margin:0 0 12px}
+.intro p:last-child,.letter p:last-child{margin-bottom:0}
+.tap-card{
+  margin:18px 0;padding:23px 17px;text-align:center;
+  border:1px solid #dcb9b7;border-radius:18px;
+  background:linear-gradient(135deg,#f8e6e5,#fff8f4);
+}
+.tap-card .envelope{font-size:38px;display:block;margin-bottom:8px}
+.tap-card p{font:italic 17px 'Playfair Display',serif;color:#8a6159;margin:0 0 14px}
+.primary,.secondary{
+  border:0;border-radius:999px;padding:14px 19px;min-height:48px;
+  cursor:pointer;transition:transform .2s,box-shadow .2s;
+  -webkit-tap-highlight-color:transparent;
+}
+.primary{background:linear-gradient(135deg,#bd7885,#a65f70);color:#fffaf8;box-shadow:0 7px 16px #a65f7038}
+.secondary{background:#fffaf7;color:#895c55;border:1px solid #d9b4b1}
+.primary:active,.secondary:active{transform:scale(.97)}
+.letter{
+  display:none;text-align:left;padding:23px 20px;margin-top:16px;
+  background:#fffdfa;border-radius:15px;border:1px solid #e5c9c5;
+  box-shadow:inset 0 0 0 5px #fbf0ed;
+  animation:appear .5s ease both;
+}
+.letter.open{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.letter .dear{font:italic 22px 'Playfair Display',serif;color:#a66e77;margin-bottom:12px}
+.letter p{font-size:17px}
+.promise{
+  margin:19px 0;padding:25px 20px;text-align:center;
+  background:linear-gradient(145deg,#80594d,#5e4038);color:#fff5ef;
+  border-radius:18px;box-shadow:0 12px 24px #68493d30;position:relative;
+}
+.promise:before,.promise:after{content:"✧";position:absolute;color:#e8c6bb;font-size:19px;top:12px}
+.promise:before{left:15px}.promise:after{right:15px}
+.promise small{display:block;text-transform:uppercase;letter-spacing:.2em;color:#e8c5c0;font-size:9px;margin-bottom:12px}
+.promise p{font:italic 22px/1.5 'Playfair Display',serif;margin:0}
+.song{
+  margin:18px 0;padding:22px 18px;text-align:center;
+  background:rgba(255,253,250,.9);border:1px solid #dfc3bd;border-radius:18px;
+}
+.song .vinyl{width:66px;height:66px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;color:#f9e7e3;font-size:25px;background:repeating-radial-gradient(circle,#6a4940 0 3px,#4b342e 4px 7px);box-shadow:0 4px 12px #68493d33}
+.song h2{font-size:25px;margin-bottom:7px}
+.song p{font:14px/1.6 'DM Sans',sans-serif;color:#89675e;margin:0 auto 15px;max-width:330px}
+.song a{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none}
+.footer{text-align:center;color:#a47b72;font:italic 16px 'Playfair Display',serif;padding:24px 10px 8px}
+.footer span{display:block;margin-top:9px;color:#bd8d8e;font:10px 'DM Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase}
+#hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:10}
+.float-heart{position:absolute;bottom:-30px;animation:rise 3.3s ease-in forwards;color:#c77f8c;text-shadow:0 2px 8px #fff;font-size:20px}
+@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(min-width:520px){.wrap{padding-top:32px}.intro p,.letter p{font-size:18px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="hearts" aria-hidden="true"></div>
+<main class="wrap">
+
+  <header class="hero">
+    <span class="sparkle sp1">✧</span><span class="sparkle sp2">✦</span>
+    <span class="sparkle sp3">✧</span><span class="sparkle sp4">✦</span>
+    <div class="mini">Te amo mucho</div>
+    <h1>Emy</h1>
+    <p class="tagline">Papa Dios me regalo un angel!</p>
+    <div class="heart-seal">♡</div>
+    <div class="ribbon">✧ ❀ ✧</div>
+    <div class="mini">Ese angel es lo mas bello que hay en toda la galaxia!</div>
+  </header>
+
+  <section class="intro">
+    <p class="kicker">Emilia</p>
+    <h2>Quiero decirte algo…</h2>
+    <p>♡Eres tan hermosa que hasta las palabras se quedan diminutas al lado tuyo. Como es posible que las personas sean tan siegas como para decir que los angeles no existen... Eres una Diosa tan divina que las mismas extrellas brillan tu camino, bellisima que las rosas dejan caer sus petalos para que camines en ellas...♡</p>
+  </section>
+
+  <section class="tap-card">
+    <span class="envelope">💌</span>
+    <p>Te escribí una cartita. Ábrela cuando quieras.</p>
+    <button class="primary" id="openLetter" type="button">Abrir mi carta ♡</button>
+    <article class="letter" id="letter">
+      <div class="dear">Mi Reina</div>
+      <p>Sabes? las palabras son lo resumido de los sentimientos humamos como el amor... Siempre pense que no encaja con lo que en realidad siento</p>
+      <p>por eso siempre digo que ese sentimiento esta fuera de todo lo que conocemos, tan grande y puro que no hay como explicarlo</p>
+      <p>Por eso quiero estar para escucharte y celebrar tus logros y apoyarte en tus sueños y acompañarte en las distintas etapas de tu vida y por supuesto abrazarte todo el tiempo!</p>
+      <p>Por que es lo mas sercano que puedo expresar a ese amor tan magnifico y te lo quiero mostrar a ti... me encanta verte como eres...Tu... Te amo Emiliaᥫ᭡</p>
+    </article>
+  </section>
+
+  <section class="promise">
+    <small>Mi promesa para ti</small>
+    <p>Hago una promesa de estar a tu lado toda mi vida y la que sigue (si hay jaja) te cuidare y amare como nunca con toda mi alma y estar en cada etapa de tu vida♡</p>
+  </section>
+
+  <section class="song">
+    <div class="vinyl">♫</div>
+    <p class="kicker">ʚTe la dedico mi niña bellaɞ</p>
+    <h2>Francés Limón</h2>
+    <a class="primary" href="https://www.youtube.com/results?search_query=Enanitos+Verdes+Frances+Limon+oficial" target="_blank" rel="noopener noreferrer">
+      <span aria-hidden="true">▶</span> Escuchar tu canción
+    </a>
+  </section>
+
+  <footer class="footer">
+    <span>ᰔᩚTe amo mucho Emilia con toda mi almaᥫ᭡</span>
+    <span>-ValentinaM<span>
+    <div class="ribbon">♡ ✧ ♡</div>
+  </footer>
+</main>
+<script>
+const openButton=document.getElementById('openLetter');
+const letter=document.getElementById('letter');
+openButton.addEventListener('click',()=>{
+  const isOpen=letter.classList.toggle('open');
+  openButton.textContent=isOpen?'Cerrar mi carta ♡':'Abrir mi carta ♡';
+  if(isOpen) letter.scrollIntoView({behavior:'smooth',block:'nearest'});
+});
+function sendHearts(){
+  const holder=document.getElementById('hearts');
+  const symbols=['♡','♥','✧','ღ'];
+  for(let i=0;i<18;i++){
+    const el=document.createElement('span');
+    el.className='float-heart';
+    el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+    el.style.left=(Math.random()*100)+'%';
+    el.style.animationDelay=(Math.random()*.9)+'s';
+    el.style.fontSize=(15+Math.random()*18)+'px';
+    holder.appendChild(el);
+    setTimeout(()=>el.remove(),4300);
+  }
+}
+document.getElementById('heartButton').addEventListener('click',sendHearts);
+</script>
+</body>
+</html>
